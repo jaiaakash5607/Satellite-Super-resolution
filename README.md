@@ -125,10 +125,9 @@ The model helps most on classes with regular linear structure (crop fields, rive
 
 ## Figures
 
-- `gain_per_class.png` – PSNR gain over bicubic for each class.
-- `class_comparison.png` – one test image per class: input, bicubic, model output, original.
+![PSNR gain over bicubic for each class](gain_per_class.png)
 
-*(Add the images here once they are in the repository, for example `![Gain per class](gain_per_class.png)`.)*
+![One test image per class: input, bicubic, model, original](class_comparison.png)
 
 ## How to run
 
@@ -172,4 +171,4 @@ The notebook includes a tiled inference function (`upscale_tensor`) that upscale
 - **EuroSAT:** P. Helber, B. Bischke, A. Dengel, D. Borth, *EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification*, IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2019. Contains modified Copernicus Sentinel-2 data.
 - Built with PyTorch, NumPy, pandas, Pillow, Matplotlib and scikit-image.
 
-*Author: add your name here.*
+*Author: [Jai Aakash](https://github.com/jaiaakash5607)*
